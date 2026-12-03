@@ -22,7 +22,9 @@
         "state_l3": "OFF",
         "state_l4": "ON",
         "state_l5": "ON",
-        "linkquality": 61
+        "linkquality": 61,
+        "countdown_l1": 0,
+        "countdown_l2": 0
     },
     "0xa4c13889ff22b15b": {
         "voltage": 2500,
@@ -46,7 +48,7 @@
     },
     "0x00158d00067c3026": {
         "occupancy": false,
-        "illuminance": 8,
+        "illuminance": 9,
         "linkquality": 98,
         "voltage": 3075,
         "battery": 100,

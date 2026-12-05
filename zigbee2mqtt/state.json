@@ -35,12 +35,12 @@
         "linkquality": 58
     },
     "0x54ef441000c6a4b2": {
-        "voltage": 2994,
-        "battery": 96,
+        "voltage": 2946,
+        "battery": 64,
         "detection_interval": 30,
-        "device_temperature": 21,
+        "device_temperature": 23,
         "power_outage_count": 4,
-        "illuminance": 0,
+        "illuminance": 6,
         "motion_sensitivity": "low",
         "trigger_indicator": false,
         "occupancy": false,
@@ -48,11 +48,11 @@
     },
     "0x00158d00067c3026": {
         "occupancy": false,
-        "illuminance": 8,
+        "illuminance": 9,
         "linkquality": 98,
         "voltage": 3075,
         "battery": 100,
-        "device_temperature": 24,
+        "device_temperature": 25,
         "power_outage_count": 2114
     }
 }

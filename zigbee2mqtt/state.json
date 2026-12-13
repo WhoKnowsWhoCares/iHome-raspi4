@@ -48,7 +48,7 @@
     },
     "0x00158d00067c3026": {
         "occupancy": false,
-        "illuminance": 9,
+        "illuminance": 8,
         "linkquality": 98,
         "voltage": 3075,
         "battery": 100,

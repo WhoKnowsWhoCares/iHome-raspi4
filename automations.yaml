@@ -659,6 +659,10 @@
     id: clear presence_sensor
     from:
     - has one
+    for:
+      hours: 0
+      minutes: 1
+      seconds: 0
   conditions: []
   actions:
   - choose:

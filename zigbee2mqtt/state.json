@@ -35,8 +35,8 @@
         "linkquality": 58
     },
     "0x54ef441000c6a4b2": {
-        "voltage": 2974,
-        "battery": 83,
+        "voltage": 2962,
+        "battery": 75,
         "detection_interval": 30,
         "device_temperature": 24,
         "power_outage_count": 4,
@@ -48,7 +48,7 @@
     },
     "0x00158d00067c3026": {
         "occupancy": false,
-        "illuminance": 8,
+        "illuminance": 9,
         "linkquality": 98,
         "voltage": 3075,
         "battery": 100,

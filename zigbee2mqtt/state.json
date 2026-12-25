@@ -48,11 +48,11 @@
     },
     "0x00158d00067c3026": {
         "occupancy": false,
-        "illuminance": 8,
+        "illuminance": 9,
         "linkquality": 98,
         "voltage": 3075,
         "battery": 100,
-        "device_temperature": 26,
+        "device_temperature": 25,
         "power_outage_count": 2114
     }
 }
